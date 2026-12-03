@@ -1,0 +1,1 @@
+/* Static design system — no JavaScript behavior required. */
